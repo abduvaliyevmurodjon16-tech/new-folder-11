@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Davlat xizmatlariga oid hujjatlarni olish tartibini bosqichma-bosqich o‘rganing."
+    />
+    <title>Hujjat Yo‘riqchi — davlat xizmatlari sodda tilda</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Hujjat Yo‘riqchi bosh sahifasi">
+        <span class="brand-mark" aria-hidden="true">h</span>
+        <span>hujjat<span class="brand-light">.yo‘riqchi</span></span>
+      </a>
+      <a class="top-link" href="https://my.gov.uz/" target="_blank" rel="noreferrer">
+        Rasmiy portal <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Davlat xizmatlari, sodda tilda</p>
+          <h1>Kerakli hujjatni<br />olish endi <span>osonroq.</span></h1>
+          <p class="hero-copy">
+            Hujjat turini tanlang — kerakli qadamlar, tayyorgarlik ro‘yxati va foydali
+            havolalarni bir joyda ko‘ring.
+          </p>
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="sr-only">Hujjat nomini qidirish</span>
+            <input id="search-input" type="search" placeholder="Masalan, ID-karta..." autocomplete="off" />
+            <kbd>/</kbd>
+          </label>
+          <p class="hero-note"><span aria-hidden="true">✳</span> Yo‘riqnomalar umumiy ma’lumot uchun</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-card">
+            <div class="art-card-top"><span class="art-logo">h.</span><span class="art-dots">•••</span></div>
+            <div class="art-avatar"></div>
+            <div class="art-line line-long"></div>
+            <div class="art-line line-short"></div>
+            <div class="art-chip"></div>
+            <span class="art-check">✓</span>
+          </div>
+          <div class="floating-note"><span>✓</span> Qadam-baqadam</div>
+          <div class="floating-spark">✳</div>
+        </div>
+      </section>
+
+      <section class="assistant-section" aria-labelledby="assistant-heading">
+        <div class="assistant-heading">
+          <div>
+            <p class="section-kicker">ONLAYN YO‘RIQCHI</p>
+            <h2 id="assistant-heading">Savolingizni bemalol bering</h2>
+          </div>
+          <span class="assistant-label"><span></span> Hujjatlar bo‘yicha yordamchi</span>
+        </div>
+        <div class="chat-panel">
+          <div class="chat-topbar">
+            <span class="assistant-avatar" aria-hidden="true">✳</span>
+            <div><strong>AI yordamchi</strong><span id="chat-status" role="status">Ulanish tekshirilmoqda...</span></div>
+            <button class="chat-clear" id="chat-clear" type="button">Suhbatni tozalash</button>
+          </div>
+          <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-label="Suhbat">
+            <article class="chat-message assistant-message">
+              <span class="message-avatar" aria-hidden="true">✳</span>
+              <div class="message-content">
+                <p>Salom! Istalgan mavzuda savolingizni yozing. Davlat hujjatlari haqida ham qadam-baqadam yordam beraman.</p>
+              </div>
+            </article>
+          </div>
+          <div class="chat-suggestions" id="chat-suggestions" aria-label="Namunaviy savollar">
+            <button type="button">ID-kartani qanday olaman?</button>
+            <button type="button">Tug‘ilganlik guvohnomasi kerak</button>
+            <button type="button">Pasport necha kunda tayyor bo‘ladi?</button>
+            <button type="button">Nikoh guvohnomasi yo‘qolgan</button>
+          </div>
+          <form class="chat-form" id="chat-form">
+            <label class="sr-only" for="chat-input">Istalgan savolingizni yozing</label>
+            <textarea id="chat-input" rows="1" maxlength="1000" placeholder="Istalgan savolingizni yozing..." required></textarea>
+            <button type="submit" aria-label="Xabarni yuborish"><span aria-hidden="true">↑</span></button>
+          </form>
+          <p class="chat-disclaimer">Savolingiz AI xizmatiga javob olish uchun yuboriladi. Davlat xizmatlarining talab, to‘lov va muddatlarini rasmiy manbadan tekshiring. Parol yoki maxfiy ma’lumot yubormang.</p>
+        </div>
+      </section>
+
+      <section class="guide-section" aria-labelledby="guide-heading">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">YO‘RIQNOMALAR</p>
+            <h2 id="guide-heading">Nimadan boshlaymiz?</h2>
+          </div>
+          <span class="guide-count" id="guide-count"></span>
+        </div>
+        <div class="filters" role="group" aria-label="Yo‘riqnomalarni turiga ko‘ra filtrlash">
+          <button class="filter-button active" data-category="all" type="button">Barchasi</button>
+          <button class="filter-button" data-category="shaxs" type="button">Shaxsni tasdiqlash</button>
+          <button class="filter-button" data-category="oila" type="button">Oila va farzand</button>
+          <button class="filter-button" data-category="boshqa" type="button">Boshqa xizmatlar</button>
+        </div>
+        <div class="guide-grid" id="guide-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">⌕</span>
+          <h3 id="search-fallback-title">Qidiruv bo‘yicha yo‘riqnoma topilmadi</h3>
+          <p><strong id="search-term"></strong> bo‘yicha alohida yo‘riqnoma hozircha ro‘yxatda yo‘q. Agar davlat hujjati yoki xizmati haqida bo‘lsa, rasmiy portalda tekshiring.</p>
+          <ol class="fallback-steps">
+            <li>Qaysi hujjat yoki xizmat kerakligini aniqlang.</li>
+            <li>Ariza, kerakli ma’lumotlar va to‘lovlarni rasmiy sahifadan tekshiring.</li>
+            <li>Arizani vakolatli portal yoki xizmat markazi orqali yuboring.</li>
+          </ol>
+          <a class="fallback-link" href="https://my.gov.uz/" target="_blank" rel="noreferrer">my.gov.uz rasmiy portalini ochish ↗</a>
+          <button class="fallback-reset" id="search-reset" type="button">Barcha yo‘riqnomalarni ko‘rsatish</button>
+        </div>
+      </section>
+
+      <aside class="notice">
+        <span class="notice-icon" aria-hidden="true">i</span>
+        <div>
+          <strong>Ma’lumotni rasmiy manbadan tekshiring</strong>
+          <p>Talablar, to‘lovlar va muddatlar o‘zgarishi mumkin. Ariza berishdan oldin rasmiy portalda aniqlashtiring.</p>
+        </div>
+        <a href="https://my.gov.uz/" target="_blank" rel="noreferrer">my.gov.uz <span aria-hidden="true">↗</span></a>
+      </aside>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">h</span><span>hujjat<span class="brand-light">.yo‘riqchi</span></span></a>
+      <p>Davlat xizmatlarini tushunish uchun sodda yo‘riqnomalar.</p>
+      <span class="footer-caption">Norasmiy ma’lumot xizmati</span>
+    </footer>
+
+    <dialog class="guide-dialog" id="guide-dialog" aria-labelledby="dialog-title">
+      <form method="dialog"><button class="dialog-close" aria-label="Yopish">×</button></form>
+      <div id="dialog-content"></div>
+    </dialog>
+  </body>
+</html>
