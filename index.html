@@ -5,141 +5,188 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Davlat xizmatlariga oid hujjatlarni olish tartibini bosqichma-bosqich o‘rganing."
+      content="Feruza — sun’iy intellekt va mashinaviy o‘rganish yo‘nalishida ishlaydigan dasturchi."
     />
-    <title>Hujjat Yo‘riqchi — davlat xizmatlari sodda tilda</title>
+    <meta name="theme-color" content="#f7f7f2" />
+    <title>Feruza — Sun’iy intellekt dasturchisi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
-    <script src="app.js" defer></script>
   </head>
   <body>
-    <header class="topbar">
-      <a class="brand" href="#" aria-label="Hujjat Yo‘riqchi bosh sahifasi">
-        <span class="brand-mark" aria-hidden="true">h</span>
-        <span>hujjat<span class="brand-light">.yo‘riqchi</span></span>
+    <header class="site-header">
+      <a class="wordmark" href="#bosh-sahifa" aria-label="Feruza — bosh sahifa">
+        <span class="wordmark-icon">f.</span>
+        <span>feruza<span class="wordmark-dot">/ai</span></span>
       </a>
-      <a class="top-link" href="https://my.gov.uz/" target="_blank" rel="noreferrer">
-        Rasmiy portal <span aria-hidden="true">↗</span>
-      </a>
+      <nav class="navigation" aria-label="Asosiy navigatsiya">
+        <a href="#men-haqimda">Men haqimda</a>
+        <a href="#konikmalar">Ko‘nikmalar</a>
+        <a href="#loyihalar">Loyihalar</a>
+        <a class="nav-contact" href="#aloqa">Bog‘lanish <span aria-hidden="true">↗</span></a>
+      </nav>
     </header>
 
     <main>
-      <section class="hero">
-        <div class="hero-content">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> Davlat xizmatlari, sodda tilda</p>
-          <h1>Kerakli hujjatni<br />olish endi <span>osonroq.</span></h1>
-          <p class="hero-copy">
-            Hujjat turini tanlang — kerakli qadamlar, tayyorgarlik ro‘yxati va foydali
-            havolalarni bir joyda ko‘ring.
-          </p>
-          <label class="search-box">
-            <span class="search-icon" aria-hidden="true">⌕</span>
-            <span class="sr-only">Hujjat nomini qidirish</span>
-            <input id="search-input" type="search" placeholder="Masalan, ID-karta..." autocomplete="off" />
-            <kbd>/</kbd>
-          </label>
-          <p class="hero-note"><span aria-hidden="true">✳</span> Yo‘riqnomalar umumiy ma’lumot uchun</p>
+      <section class="hero" id="bosh-sahifa">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> AI / ML DASTURCHI PORTFOLIOSI</p>
+          <h1>Salom, men<br />Feruza<span class="accent">.</span></h1>
+          <p class="hero-role">Men <span>sun’iy intellekt dasturchisiman</span> — ma’lumot va zamonaviy AI texnologiyalari yordamida foydali yechimlar yarataman.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#loyihalar">Ishlarimni ko‘ring <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#aloqa">Men bilan bog‘laning <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-footnote">
+            <span class="status-dot"></span>
+            <span>Portfolio — 2026</span>
+          </div>
         </div>
         <div class="hero-art" aria-hidden="true">
-          <div class="art-orbit orbit-one"></div>
-          <div class="art-orbit orbit-two"></div>
-          <div class="art-card">
-            <div class="art-card-top"><span class="art-logo">h.</span><span class="art-dots">•••</span></div>
-            <div class="art-avatar"></div>
-            <div class="art-line line-long"></div>
-            <div class="art-line line-short"></div>
-            <div class="art-chip"></div>
-            <span class="art-check">✓</span>
+          <div class="art-glow"></div>
+          <div class="code-window">
+            <div class="window-bar">
+              <span class="window-dots"><i></i><i></i><i></i></span>
+              <span class="window-file">feruza.py</span>
+              <span class="window-menu">•••</span>
+            </div>
+            <div class="code-content" aria-hidden="true">
+              <p><span class="line-number">01</span><span class="code-purple">class</span> Developer:</p>
+              <p><span class="line-number">02</span>&nbsp; name = <span class="code-green">"Feruza"</span></p>
+              <p><span class="line-number">03</span>&nbsp; role = <span class="code-green">"AI dasturchi"</span></p>
+              <p><span class="line-number">04</span>&nbsp; focus = [<span class="code-green">"ML"</span>, <span class="code-green">"AI"</span>]</p>
+              <p><span class="line-number">05</span>&nbsp; builds_with_care = <span class="code-orange">True</span></p>
+              <p><span class="line-number">06</span>&nbsp; <span class="code-purple">def</span> create(): ...</p>
+              <p class="code-comment"><span class="line-number">07</span># Foydali g‘oyalarni ishga tushiramiz</p>
+              <p class="code-cursor"><span class="line-number">08</span><span></span></p>
+            </div>
+            <div class="window-footer">            <span>UTF-8</span><span>Python</span><span>⌘ S</span></div>
           </div>
-          <div class="floating-note"><span>✓</span> Qadam-baqadam</div>
-          <div class="floating-spark">✳</div>
+          <span class="art-sticker sticker-top">hello, world! <b>✳</b></span>
+          <span class="art-sticker sticker-bottom"><b>✦</b> kreativ fikrlar</span>
+        </div>
+        <a class="scroll-cue" href="#men-haqimda" aria-label="Pastga aylantirish"><span></span></a>
+      </section>
+
+      <section class="about section-wrap" id="men-haqimda">
+        <div class="section-label"><span>01</span> MEN HAQIMDA</div>
+        <div class="about-content">
+          <h2>Ma’lumotlardan<br />aqlli yechimlargacha.</h2>
+          <div class="about-text">
+            <p>Men Feruza, sun’iy intellekt va mashinaviy o‘rganish yo‘nalishida ishlaydigan dasturchiman. Ma’lumotni tahlil qilib, murakkab vazifalarni yengillashtiradigan yechimlar yaratishga qiziqaman.</p>
+            <p>Bu sahifada AI loyihalarim, texnik ko‘nikmalarim va yangi g‘oyalarim bilan bo‘lishaman. Quyidagi ishlar va texnologiyalar hozircha namuna — ularni o‘zingiznikiga moslang.</p>
+          </div>
         </div>
       </section>
 
-      <section class="assistant-section" aria-labelledby="assistant-heading">
-        <div class="assistant-heading">
-          <div>
-            <p class="section-kicker">ONLAYN YO‘RIQCHI</p>
-            <h2 id="assistant-heading">Savolingizni bemalol bering</h2>
-          </div>
-          <span class="assistant-label"><span></span> Hujjatlar bo‘yicha yordamchi</span>
-        </div>
-        <div class="chat-panel">
-          <div class="chat-topbar">
-            <span class="assistant-avatar" aria-hidden="true">✳</span>
-            <div><strong>AI yordamchi</strong><span id="chat-status" role="status">Ulanish tekshirilmoqda...</span></div>
-            <button class="chat-clear" id="chat-clear" type="button">Suhbatni tozalash</button>
-          </div>
-          <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-label="Suhbat">
-            <article class="chat-message assistant-message">
-              <span class="message-avatar" aria-hidden="true">✳</span>
-              <div class="message-content">
-                <p>Salom! Istalgan mavzuda savolingizni yozing. Davlat hujjatlari haqida ham qadam-baqadam yordam beraman.</p>
-              </div>
-            </article>
-          </div>
-          <div class="chat-suggestions" id="chat-suggestions" aria-label="Namunaviy savollar">
-            <button type="button">ID-kartani qanday olaman?</button>
-            <button type="button">Tug‘ilganlik guvohnomasi kerak</button>
-            <button type="button">Pasport necha kunda tayyor bo‘ladi?</button>
-            <button type="button">Nikoh guvohnomasi yo‘qolgan</button>
-          </div>
-          <form class="chat-form" id="chat-form">
-            <label class="sr-only" for="chat-input">Istalgan savolingizni yozing</label>
-            <textarea id="chat-input" rows="1" maxlength="1000" placeholder="Istalgan savolingizni yozing..." required></textarea>
-            <button type="submit" aria-label="Xabarni yuborish"><span aria-hidden="true">↑</span></button>
-          </form>
-          <p class="chat-disclaimer">Savolingiz AI xizmatiga javob olish uchun yuboriladi. Davlat xizmatlarining talab, to‘lov va muddatlarini rasmiy manbadan tekshiring. Parol yoki maxfiy ma’lumot yubormang.</p>
-        </div>
-      </section>
-
-      <section class="guide-section" aria-labelledby="guide-heading">
+      <section class="skills section-wrap" id="konikmalar">
         <div class="section-heading">
-          <div>
-            <p class="section-kicker">YO‘RIQNOMALAR</p>
-            <h2 id="guide-heading">Nimadan boshlaymiz?</h2>
-          </div>
-          <span class="guide-count" id="guide-count"></span>
+          <div class="section-label"><span>02</span> AI / ML KO‘NIKMALARI</div>
+          <p class="section-hint">Texnologiyalar ro‘yxatini o‘zingiz amalda ishlatadigan vositalar bilan yangilang.</p>
         </div>
-        <div class="filters" role="group" aria-label="Yo‘riqnomalarni turiga ko‘ra filtrlash">
-          <button class="filter-button active" data-category="all" type="button">Barchasi</button>
-          <button class="filter-button" data-category="shaxs" type="button">Shaxsni tasdiqlash</button>
-          <button class="filter-button" data-category="oila" type="button">Oila va farzand</button>
-          <button class="filter-button" data-category="boshqa" type="button">Boshqa xizmatlar</button>
-        </div>
-        <div class="guide-grid" id="guide-grid" aria-live="polite"></div>
-        <div class="empty-state" id="empty-state" hidden>
-          <span aria-hidden="true">⌕</span>
-          <h3 id="search-fallback-title">Qidiruv bo‘yicha yo‘riqnoma topilmadi</h3>
-          <p><strong id="search-term"></strong> bo‘yicha alohida yo‘riqnoma hozircha ro‘yxatda yo‘q. Agar davlat hujjati yoki xizmati haqida bo‘lsa, rasmiy portalda tekshiring.</p>
-          <ol class="fallback-steps">
-            <li>Qaysi hujjat yoki xizmat kerakligini aniqlang.</li>
-            <li>Ariza, kerakli ma’lumotlar va to‘lovlarni rasmiy sahifadan tekshiring.</li>
-            <li>Arizani vakolatli portal yoki xizmat markazi orqali yuboring.</li>
-          </ol>
-          <a class="fallback-link" href="https://my.gov.uz/" target="_blank" rel="noreferrer">my.gov.uz rasmiy portalini ochish ↗</a>
-          <button class="fallback-reset" id="search-reset" type="button">Barcha yo‘riqnomalarni ko‘rsatish</button>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-index">01 / AI ASOSLARI</span>
+            <h3>Mashina o‘rganishi</h3>
+            <p>Ma’lumotlardan naqshlarni topish va model yechimlarini ishlab chiqish.</p>
+            <div class="skill-tags"><span>Python</span><span>Machine Learning</span><span>Data</span></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-index">02 / GENERATIV AI</span>
+            <h3>Til modellari</h3>
+            <p>AI modellarini amaliy vazifalarga ulash va foydalanuvchiga qulay qilish.</p>
+            <div class="skill-tags"><span>LLM</span><span>Prompt design</span><span>AI API</span></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-index">03 / MAS’ULIYATLI AI</span>
+            <h3>Ishonchli yechimlar</h3>
+            <p>AI tizimlarini sinash, natijalarni baholash va xavflarni hisobga olish.</p>
+            <div class="skill-tags"><span>Evaluation</span><span>Git</span><span>Responsible AI</span></div>
+          </article>
         </div>
       </section>
 
-      <aside class="notice">
-        <span class="notice-icon" aria-hidden="true">i</span>
-        <div>
-          <strong>Ma’lumotni rasmiy manbadan tekshiring</strong>
-          <p>Talablar, to‘lovlar va muddatlar o‘zgarishi mumkin. Ariza berishdan oldin rasmiy portalda aniqlashtiring.</p>
+      <section class="projects section-wrap" id="loyihalar">
+        <div class="projects-heading">
+          <div>
+            <div class="section-label"><span>03</span> TANLANGAN ISHLAR</div>
+            <h2>So‘nggi loyihalar<span class="accent">.</span></h2>
+          </div>
+          <p>Bu namuna kartalarni o‘z loyihalaringiz va havolalaringiz bilan almashtiring.</p>
         </div>
-        <a href="https://my.gov.uz/" target="_blank" rel="noreferrer">my.gov.uz <span aria-hidden="true">↗</span></a>
-      </aside>
+        <div class="project-grid">
+          <article class="project-card project-large">
+            <div class="project-visual visual-lilac">
+              <div class="mock-browser">
+                <div class="mock-browser-top"><i></i><i></i><i></i><span>yourproject.uz</span></div>
+                <div class="mock-page">
+                  <div class="mock-nav"><b>studio.</b><span>Haqida　 Ishlar　 Bog‘lanish</span></div>
+                  <div class="mock-hero"><small>AI BILAN YANGI IMKONIYATLAR</small><strong>Aqlli<br />yechimlar<br />yaratamiz<span>.</span></strong><i></i></div>
+                  <div class="mock-bottom"><span>01 — 03</span><span>↘</span></div>
+                </div>
+              </div>
+              <span class="project-chip">NAMUNA</span>
+            </div>
+            <div class="project-info">
+              <div><h3>AI savol-javob yordamchisi</h3><p>O‘zbek tilidagi matnlar uchun aqlli yordamchi</p></div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-peach">
+              <div class="task-preview">
+                <div class="task-title"><span>Model tahlili</span><b>•••</b></div>
+                <div class="task-progress"><span></span></div>
+                <div class="task-row"><i>✓</i><span>Ma’lumotlarni tayyorlash</span></div>
+                <div class="task-row"><i></i><span>Modelni o‘qitish</span></div>
+                <div class="task-row"><i></i><span>Natijalarni baholash</span></div>
+                <div class="task-add">＋ Tahlilni boshlash</div>
+              </div>
+              <span class="project-chip">NAMUNA</span>
+            </div>
+            <div class="project-info">
+              <div><h3>Ma’lumot tahlili paneli</h3><p>Model natijalarini ko‘rish uchun dashboard</p></div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-mint">
+              <div class="shop-preview">
+                <span class="shop-kicker">SHAKLLANTIRUVCHI AI</span>
+                <strong>Aqlli<br />tavsiyalar<span>.</span></strong>
+                <div class="shop-products"><i>✳</i><i>◒</i><i>✦</i></div>
+                <span class="shop-link">Katalogni ko‘rish　↗</span>
+              </div>
+              <span class="project-chip">NAMUNA</span>
+            </div>
+            <div class="project-info">
+              <div><h3>Tavsiya tizimi</h3><p>Foydalanuvchiga mos kontentni tavsiya qilish</p></div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section-wrap" id="aloqa">
+        <div class="contact-content">
+          <div class="section-label"><span>04</span> ALOQA</div>
+          <h2>Yaxshi g‘oyangiz<br />bormi<span class="accent">?</span></h2>
+          <p>Hamkorlik, loyiha yoki shunchaki salomlashish uchun yozing.</p>
+          <a class="button button-light" href="mailto:feruza@example.com">feruza@example.com <span aria-hidden="true">↗</span></a>
+          <span class="contact-note">Ishlatishdan oldin namunaviy email manzilini o‘zingiznikiga almashtiring.</span>
+        </div>
+        <div class="contact-mark" aria-hidden="true">f<span>.</span></div>
+      </section>
     </main>
 
-    <footer>
-      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">h</span><span>hujjat<span class="brand-light">.yo‘riqchi</span></span></a>
-      <p>Davlat xizmatlarini tushunish uchun sodda yo‘riqnomalar.</p>
-      <span class="footer-caption">Norasmiy ma’lumot xizmati</span>
+    <footer class="site-footer">
+      <a class="wordmark" href="#bosh-sahifa"><span class="wordmark-icon">f.</span><span>feruza<span class="wordmark-dot">/ai</span></span></a>
+      <p>O‘zbekistonda mehr bilan yaratildi <span aria-label="yurak">♡</span></p>
+      <a class="back-top" href="#bosh-sahifa">Yuqoriga <span aria-hidden="true">↑</span></a>
     </footer>
-
-    <dialog class="guide-dialog" id="guide-dialog" aria-labelledby="dialog-title">
-      <form method="dialog"><button class="dialog-close" aria-label="Yopish">×</button></form>
-      <div id="dialog-content"></div>
-    </dialog>
   </body>
 </html>
